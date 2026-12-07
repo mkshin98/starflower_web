@@ -1,0 +1,1683 @@
+{
+ "source": "STARFLOWER G_DeepSkyInfo.cpp g_DeepSkyInfo[], G_Image.cpp g_ImageDrawInfo[]",
+ "list": [
+  {
+   "iImageIdx": null,
+   "szName": "*** 우리 은하 ***",
+   "szDistance": "-",
+   "lDistance": 0.0,
+   "szDistanceError": "-",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 블랙홀 **",
+   "szDistance": "은하 중심",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 97.0,
+   "szName": "은하 중심 블랙홀",
+   "szDistance": "26,673",
+   "lDistance": 26673.0,
+   "szDistanceError": "±42",
+   "iNameIdx": null,
+   "enSourceData": "SD_EXTRADEEPSKY",
+   "iIdx_ofSD": 6.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": true,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 1. 암흑 성운 **",
+   "szDistance": "별의 요람",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 102.0,
+   "szName": "말머리 성운",
+   "szDistance": "1,375",
+   "lDistance": 1375.0,
+   "szDistanceError": "±54",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 8274.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast301_mib_orion_belt.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 115.0,
+   "szName": "창조의 기둥 (수리 성운)",
+   "szDistance": "7,000",
+   "lDistance": 7000.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast200_eagle_nebula.html",
+   "bGoto_StopWhenVisible": false,
+   "iImageIdx_With": 95.0
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 2. 발광 성운 **",
+   "szDistance": "갓 태어난 별",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 90.0,
+   "szName": "사투르누스 성운",
+   "szDistance": "450",
+   "lDistance": 450.0,
+   "szDistanceError": "±10",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 12444.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast203_saturnus_nebula.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 91.0,
+   "szName": "오리온 성운/바나드 루프",
+   "szDistance": "1,344",
+   "lDistance": 1344.0,
+   "szDistanceError": "±20",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 1976.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast301_mib_orion_belt.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 92.0,
+   "szName": "북아메리카/펠리칸 성운",
+   "szDistance": "2,590",
+   "lDistance": 2590.0,
+   "szDistanceError": "±80",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 7000.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z23_constellation/const_cygnus.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "석호 성운",
+   "szDistance": "4,100",
+   "lDistance": 4100.0,
+   "szDistanceError": "±20",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 6523.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 94.0,
+   "szName": "삼렬 성운",
+   "szDistance": "4,100",
+   "lDistance": 4100.0,
+   "szDistanceError": "±20",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 6514.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast207_H_II_region.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 113.0,
+   "szName": "장미 성운",
+   "szDistance": "5,200",
+   "lDistance": 5200.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 2244.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast207_H_II_region.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "오메가 성운",
+   "szDistance": "5,500",
+   "lDistance": 5500.0,
+   "szDistanceError": "±20",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 6618.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast207_H_II_region.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 95.0,
+   "szName": "수리 성운",
+   "szDistance": "7,000",
+   "lDistance": 7000.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 12543.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast200_eagle_nebula.html",
+   "bGoto_StopWhenVisible": false,
+   "iImageIdx_With": 115.0
+  },
+  {
+   "iImageIdx": 107.0,
+   "szName": "하트 앤 소울 성운",
+   "szDistance": "7,500",
+   "lDistance": 7500.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": "1805 + NGCNO",
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z23_constellation/const_cassiopeia_mongolia.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 105.0,
+   "szName": "용골 성운",
+   "szDistance": "8,500",
+   "lDistance": 8500.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 3372.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast205_carina_nebula.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 3. 산개 성단 **",
+   "szDistance": "별의 형제들",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 93.0,
+   "szName": "크리스마스 트리 성단·성운",
+   "szDistance": "2,700",
+   "lDistance": 2700.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 2264.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast204_christmas_tree.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 112.0,
+   "szName": "플레이아데스 성단",
+   "szDistance": "444",
+   "lDistance": 444.0,
+   "szDistanceError": "±3.9",
+   "iNameIdx": null,
+   "enSourceData": "SD_EXTRADEEPSKY",
+   "iIdx_ofSD": 3.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 114.0,
+   "szName": "M35",
+   "szDistance": "2,970",
+   "lDistance": 2970.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 2168.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 114.0,
+   "szName": "NGC 2158",
+   "szDistance": "11,000",
+   "lDistance": 11000.0,
+   "szDistanceError": "±1000",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 2158.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 108.0,
+   "szName": "M38",
+   "szDistance": "3,480",
+   "lDistance": 3480.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 1960.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 108.0,
+   "szName": "M36",
+   "szDistance": "4,340",
+   "lDistance": 4340.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 1960.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "이중 성단",
+   "szDistance": "7,200",
+   "lDistance": 7200.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 869.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 4. 행성상 성운 **",
+   "szDistance": "별의 마지막",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 110.0,
+   "szName": "신의 눈동자 성운",
+   "szDistance": "695",
+   "lDistance": 695.0,
+   "szDistanceError": "±100",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 7293.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "고리 성운",
+   "szDistance": "2,567",
+   "lDistance": 2567.0,
+   "szDistanceError": "±115",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 6720.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 5. 초신성 잔해 **",
+   "szDistance": "무거운 별의 폭발",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 117.0,
+   "szName": "베일 성운",
+   "szDistance": "2,400",
+   "lDistance": 2400.0,
+   "szDistanceError": "±80",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 116.0,
+   "szName": "게 성운",
+   "szDistance": "6,500",
+   "lDistance": 6500.0,
+   "szDistanceError": "±1,600",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 1952.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "** 구상 성단 **",
+   "szDistance": "늙은 별 무리",
+   "lDistance": 0.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "오메가 센타우리",
+   "szDistance": "15,800",
+   "lDistance": 15800.0,
+   "szDistanceError": "±1100",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 5139.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "https://starflower.info/z20_boast/boast402_milkyway_globular_cluster.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 96.0,
+   "szName": "M13 구상 성단",
+   "szDistance": "23,600",
+   "lDistance": 23600.0,
+   "szDistanceError": "±140",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 6205.0,
+   "iTarget_SizeLevel": 110.0,
+   "iTarget_ViewPoint_SkyRA": 179.79,
+   "iTarget_ViewPoint_SkyDec": 7.27,
+   "iTarget_CenterX_ofImage": 2730.0,
+   "iTarget_CenterY_ofImage": 2826.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast402_milkyway_globular_cluster.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "M15 구상 성단",
+   "szDistance": "35,690",
+   "lDistance": 35690.0,
+   "szDistanceError": "±430",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 7078.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "***국부 은하군 * **",
+   "szDistance": " - ",
+   "lDistance": 0.0,
+   "szDistanceError": " - ",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 103.0,
+   "szName": "대마젤란 은하",
+   "szDistance": "163,000",
+   "lDistance": 163000.0,
+   "szDistanceError": "±1,400",
+   "iNameIdx": null,
+   "enSourceData": "SD_SHAPE",
+   "iIdx_ofSD": 94.0,
+   "iTarget_SizeLevel": 94.0,
+   "iTarget_ViewPoint_SkyRA": 188.0,
+   "iTarget_ViewPoint_SkyDec": 9.0,
+   "iTarget_CenterX_ofImage": 5400.0,
+   "iTarget_CenterY_ofImage": 5434.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast414_magellanic_cloud.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 111.0,
+   "szName": "타란툴라 성운",
+   "szDistance": "163,000",
+   "lDistance": 163000.0,
+   "szDistanceError": "±1,400",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 2070.0,
+   "iTarget_SizeLevel": 94.0,
+   "iTarget_ViewPoint_SkyRA": 175.34,
+   "iTarget_ViewPoint_SkyDec": 8.8,
+   "iTarget_CenterX_ofImage": 5400.0,
+   "iTarget_CenterY_ofImage": 5434.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast207_H_II_region.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 106.0,
+   "szName": "소마젤란 은하",
+   "szDistance": "203.700",
+   "lDistance": 203700.0,
+   "szDistanceError": "±1,500",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 292.0,
+   "iTarget_SizeLevel": 94.0,
+   "iTarget_ViewPoint_SkyRA": 188.0,
+   "iTarget_ViewPoint_SkyDec": 9.0,
+   "iTarget_CenterX_ofImage": 5400.0,
+   "iTarget_CenterY_ofImage": 5434.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast414_magellanic_cloud.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 98.0,
+   "szName": "안드로메다 은하",
+   "szDistance": "254만",
+   "lDistance": 2540000.0,
+   "szDistanceError": "±11만",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 224.0,
+   "iTarget_SizeLevel": 62.0,
+   "iTarget_ViewPoint_SkyRA": 184.0,
+   "iTarget_ViewPoint_SkyDec": 7.0,
+   "iTarget_CenterX_ofImage": -42886.0,
+   "iTarget_CenterY_ofImage": 34000.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast410_andromeda.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "*** 가까운 은하/은하단 ***",
+   "szDistance": "-",
+   "lDistance": 0.0,
+   "szDistanceError": "-",
+   "iNameIdx": null,
+   "enSourceData": "SD_NONE",
+   "iIdx_ofSD": 0.0,
+   "iTarget_SizeLevel": null,
+   "iTarget_ViewPoint_SkyRA": null,
+   "iTarget_ViewPoint_SkyDec": null,
+   "iTarget_CenterX_ofImage": null,
+   "iTarget_CenterY_ofImage": null,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 104.0,
+   "szName": "NGC 5128",
+   "szDistance": "1,725만",
+   "lDistance": 17253652.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 5128.0,
+   "iTarget_SizeLevel": 38.0,
+   "iTarget_ViewPoint_SkyRA": 256.0,
+   "iTarget_ViewPoint_SkyDec": 5.0,
+   "iTarget_CenterX_ofImage": 267400.0,
+   "iTarget_CenterY_ofImage": -74235.0,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "M51 소용돌이 은하",
+   "szDistance": "2,459만",
+   "lDistance": 24592162.0,
+   "szDistanceError": "±1천만",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 5194.0,
+   "iTarget_SizeLevel": 36.0,
+   "iTarget_ViewPoint_SkyRA": 194.0,
+   "iTarget_ViewPoint_SkyDec": 13.0,
+   "iTarget_CenterX_ofImage": -188892.0,
+   "iTarget_CenterY_ofImage": -576339.0,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": null,
+   "szName": "M104 솜브레로 은하",
+   "szDistance": "4,044만",
+   "lDistance": 40443344.0,
+   "szDistanceError": "±1천만",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 4594.0,
+   "iTarget_SizeLevel": 28.0,
+   "iTarget_ViewPoint_SkyRA": 223.0,
+   "iTarget_ViewPoint_SkyDec": 12.0,
+   "iTarget_CenterX_ofImage": 447524.0,
+   "iTarget_CenterY_ofImage": -775761.0,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 99.0,
+   "szName": "처녀 은하단",
+   "szDistance": "5,380만",
+   "lDistance": 53800000.0,
+   "szDistanceError": "±30만",
+   "iNameIdx": null,
+   "enSourceData": "SD_CMG_CLUSTER",
+   "iIdx_ofSD": 16.0,
+   "iTarget_SizeLevel": 18.0,
+   "iTarget_ViewPoint_SkyRA": 198.0,
+   "iTarget_ViewPoint_SkyDec": 10.0,
+   "iTarget_CenterX_ofImage": 383266.0,
+   "iTarget_CenterY_ofImage": -1868287.0,
+   "szRefURL": "https://starflower.info/z20_boast/boast412_virgo_cluster_of_galaxies.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 109.0,
+   "szName": "페가수스 I 은하단",
+   "szDistance": "2억 5000만",
+   "lDistance": 250000000.0,
+   "szDistanceError": "±30만",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 7619.0,
+   "iTarget_SizeLevel": 16.0,
+   "iTarget_ViewPoint_SkyRA": 174.0,
+   "iTarget_ViewPoint_SkyDec": 3.0,
+   "iTarget_CenterX_ofImage": -2063990.0,
+   "iTarget_CenterY_ofImage": 2429595.0,
+   "szRefURL": "https://starflower.info/z30_deepsky_sketch/NGC/NGC7611_Pegasus_I_Cluster.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 101.0,
+   "szName": "스테판의 5중주",
+   "szDistance": "3억 1000만",
+   "lDistance": 310000000.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_NGC2000",
+   "iIdx_ofSD": 7317.0,
+   "iTarget_SizeLevel": 10.0,
+   "iTarget_ViewPoint_SkyRA": 140.0,
+   "iTarget_ViewPoint_SkyDec": 7.0,
+   "iTarget_CenterX_ofImage": -4434086.0,
+   "iTarget_CenterY_ofImage": 2605444.0,
+   "szRefURL": "https://starflower.info/z23_constellation/const_pegasus_mongolia.html",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  },
+  {
+   "iImageIdx": 100.0,
+   "szName": "머리털 은하단",
+   "szDistance": "3억 3300만",
+   "lDistance": 333000000.0,
+   "szDistanceError": "",
+   "iNameIdx": null,
+   "enSourceData": "SD_CMG_CLUSTER",
+   "iIdx_ofSD": 20.0,
+   "iTarget_SizeLevel": 8.0,
+   "iTarget_ViewPoint_SkyRA": 136.0,
+   "iTarget_ViewPoint_SkyDec": 9.0,
+   "iTarget_CenterX_ofImage": 304601.0,
+   "iTarget_CenterY_ofImage": -6589812.0,
+   "szRefURL": "",
+   "bGoto_StopWhenVisible": null,
+   "iImageIdx_With": null
+  }
+ ],
+ "images": {
+  "97": {
+   "file": "photos/img_097.jpg",
+   "credit": " Event Horizon Telescope",
+   "widthDeg": 0.07870982476386201,
+   "heightDeg": 0.07870982476386201,
+   "raDeg": 266.41683708333335,
+   "decDeg": -29.00781055555555,
+   "C": [
+    0.9999992020338225,
+    -0.0009730014862305431,
+    -0.0008057293750714303
+   ],
+   "top": [
+    -0.0012502850643417596,
+    -0.8535902197861434,
+    -0.5209435415404452
+   ],
+   "right": [
+    -0.00018088387419433103,
+    0.5209441332365223,
+    -0.8535907551792443
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.043,
+    0.0,
+    0.0
+   ]
+  },
+  "102": {
+   "file": "photos/img_102.jpg",
+   "credit": "Stephanh",
+   "widthDeg": 2.570790692346194,
+   "heightDeg": 1.8946727402591448,
+   "raDeg": 85.26013291666668,
+   "decDeg": -2.374513472222222,
+   "C": [
+    -0.8541873546315898,
+    -0.4330819377522314,
+    -0.2877568389808644
+   ],
+   "top": [
+    0.13934087377844503,
+    0.34251671141358614,
+    -0.9291213178574054
+   ],
+   "right": [
+    0.5009471869190866,
+    -0.8337399700117506,
+    -0.23222742801542465
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.18,
+    0.063,
+    0.067
+   ]
+  },
+  "115": {
+   "file": "photos/img_115.jpg",
+   "credit": "NASA, ESA, CSA, STScI",
+   "widthDeg": 0.06700465442086169,
+   "heightDeg": 0.1160541553523831,
+   "raDeg": 274.78105708333334,
+   "decDeg": -13.812564444444446,
+   "C": [
+    0.9563000773624136,
+    0.2921159365694107,
+    0.012587360279969456
+   ],
+   "top": [
+    -0.12376371892474627,
+    0.36541102386677154,
+    0.9225818801139303
+   ],
+   "right": [
+    0.26490130976376497,
+    -0.8838229818458071,
+    0.3855959450598881
+   ],
+   "darkAlpha": 50.0,
+   "bg": [
+    0.137,
+    0.125,
+    0.161
+   ]
+  },
+  "95": {
+   "file": "photos/img_095.jpg",
+   "credit": "European Southern Observatory (ESO)",
+   "widthDeg": 0.5342070606729027,
+   "heightDeg": 0.5342070606729027,
+   "raDeg": 274.70416666666665,
+   "decDeg": -13.76361111111111,
+   "C": [
+    0.9562403227868558,
+    0.29224051034805615,
+    0.014139631819720166
+   ],
+   "top": [
+    -0.1196166132266765,
+    0.3463797426716081,
+    0.930436961705053
+   ],
+   "right": [
+    0.26701369050419355,
+    -0.8914126754642084,
+    0.36617909703459667
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.086,
+    0.063,
+    0.078
+   ]
+  },
+  "90": {
+   "file": "photos/img_090.jpg",
+   "credit": "한종현",
+   "widthDeg": 10.992066560853011,
+   "heightDeg": 7.339147471438222,
+   "raDeg": 249.39422541666664,
+   "decDeg": -24.18570875,
+   "C": [
+    0.961637292018243,
+    -0.08484292950621153,
+    0.2608742913984138
+   ],
+   "top": [
+    -0.1973435255441096,
+    0.4466048154466485,
+    0.8726967811019395
+   ],
+   "right": [
+    -0.1905498662440933,
+    -0.8906996217202908,
+    0.4127286425021761
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.141,
+    0.239,
+    0.267
+   ]
+  },
+  "91": {
+   "file": "photos/img_091.jpg",
+   "credit": "김도익",
+   "widthDeg": 1.0013714500961093,
+   "heightDeg": 0.683317987038288,
+   "raDeg": 83.71896249999999,
+   "decDeg": -5.498287222222222,
+   "C": [
+    -0.823816455171352,
+    -0.4578884210796911,
+    -0.3341625981914421
+   ],
+   "top": [
+    -0.07719571459044619,
+    0.6746318487428453,
+    -0.7341067295091915
+   ],
+   "right": [
+    0.5615757026775446,
+    -0.5789732830649083,
+    -0.5911198420449644
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.196,
+    0.188,
+    0.145
+   ]
+  },
+  "92": {
+   "file": "photos/img_092.jpg",
+   "credit": "한종현",
+   "widthDeg": 3.6472764159524242,
+   "heightDeg": 2.4181281964794707,
+   "raDeg": 314.21666666666664,
+   "decDeg": 44.45833333333334,
+   "C": [
+    0.08062503468828267,
+    0.9966816528794605,
+    -0.011193149466514188
+   ],
+   "top": [
+    -0.6458270021235508,
+    0.060790203652896335,
+    0.7610598100464552
+   ],
+   "right": [
+    0.7592147832528158,
+    -0.05413163542057367,
+    0.6485851362289101
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.188,
+    0.063,
+    0.071
+   ]
+  },
+  "94": {
+   "file": "photos/img_094.jpg",
+   "credit": "Kjmiller84 - Own work, CC BY-SA 4.0",
+   "widthDeg": 0.9296370673352721,
+   "heightDeg": 0.9296370673352721,
+   "raDeg": 270.62083333333334,
+   "decDeg": -23.010555555555555,
+   "C": [
+    0.9924771609513807,
+    0.12234375245017384,
+    -0.004592518513591694
+   ],
+   "top": [
+    0.04485401028514766,
+    -0.3284494814202629,
+    0.9434559109550908
+   ],
+   "right": [
+    0.11391752609334074,
+    -0.9365644368601506,
+    -0.3314662167666594
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.22,
+    0.133,
+    0.149
+   ]
+  },
+  "113": {
+   "file": "photos/img_113.jpg",
+   "credit": "김도익",
+   "widthDeg": 2.536474920287941,
+   "heightDeg": 1.6953135830861783,
+   "raDeg": 98.04113625000001,
+   "decDeg": 4.957651666666667,
+   "C": [
+    -0.8957790678463092,
+    -0.44311387713232364,
+    -0.03507069290956889
+   ],
+   "top": [
+    -0.3400335434738043,
+    0.6323020570279239,
+    0.6961115557084976
+   ],
+   "right": [
+    -0.28628141909849075,
+    0.6354873724717245,
+    -0.7170765290454975
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.125,
+    0.102,
+    0.118
+   ]
+  },
+  "107": {
+   "file": "photos/img_107.jpg",
+   "credit": "Miguel Claro",
+   "widthDeg": 5.239264769391267,
+   "heightDeg": 3.4526754830288446,
+   "raDeg": 41.00753375,
+   "decDeg": 61.15014744444445,
+   "C": [
+    -0.7203022039476026,
+    0.6933501036710028,
+    0.02074533026095883
+   ],
+   "top": [
+    -0.2877627161197794,
+    -0.2714691624082001,
+    -0.9184209890201539
+   ],
+   "right": [
+    -0.6311555705209244,
+    -0.667510395125649,
+    0.3950601450407346
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.188,
+    0.165,
+    0.161
+   ]
+  },
+  "105": {
+   "file": "photos/img_105.jpg",
+   "credit": "Harel Boren",
+   "widthDeg": 2.183177714245361,
+   "heightDeg": 2.269328134153022,
+   "raDeg": 160.9315775,
+   "decDeg": -59.675067027777786,
+   "C": [
+    0.29974746948713327,
+    -0.9539403446259398,
+    -0.01221775065237448
+   ],
+   "top": [
+    -0.436764398108786,
+    -0.1486034416062973,
+    0.8872169282015722
+   ],
+   "right": [
+    -0.8481676220422057,
+    -0.2606047506046412,
+    -0.46119068603080304
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.141,
+    0.11,
+    0.129
+   ]
+  },
+  "93": {
+   "file": "photos/img_093.jpg",
+   "credit": "이양수",
+   "widthDeg": 3.65249318857288,
+   "heightDeg": 2.266104767910308,
+   "raDeg": 100.0728,
+   "decDeg": 9.92612,
+   "C": [
+    -0.9210496906658825,
+    -0.38777942914019076,
+    0.03598029544055886
+   ],
+   "top": [
+    0.31686888174338435,
+    -0.7999111767165707,
+    -0.5096432292757437
+   ],
+   "right": [
+    0.22641020097817854,
+    -0.45800570269333873,
+    0.8596331759497199
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.231,
+    0.188,
+    0.231
+   ]
+  },
+  "112": {
+   "file": "photos/img_112.jpg",
+   "credit": "김도익",
+   "widthDeg": 2.075103316619909,
+   "heightDeg": 1.3820642979164188,
+   "raDeg": 56.62725833333333,
+   "decDeg": 24.14193611111111,
+   "C": [
+    -0.8910511453719204,
+    0.2145530339485923,
+    -0.3999935648917907
+   ],
+   "top": [
+    -0.15350511579237022,
+    0.6868669680778711,
+    0.7103871814645053
+   ],
+   "right": [
+    0.42715809222928214,
+    0.694392370196395,
+    -0.5790986103040422
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.157,
+    0.184,
+    0.259
+   ]
+  },
+  "114": {
+   "file": "photos/img_114.jpg",
+   "credit": "김석희",
+   "widthDeg": 1.7830745727149306,
+   "heightDeg": 1.1938241475130436,
+   "raDeg": 92.09488875000001,
+   "decDeg": 24.273601,
+   "C": [
+    -0.9927600510014827,
+    -0.11461740498138558,
+    0.03592118610049514
+   ],
+   "top": [
+    -0.11154911511313632,
+    0.9906802666000842,
+    0.07816267834882835
+   ],
+   "right": [
+    -0.044545213581367205,
+    0.07358980802067079,
+    -0.9962932620982995
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.047,
+    0.031,
+    0.047
+   ]
+  },
+  "108": {
+   "file": "photos/img_108.jpg",
+   "credit": "ESO",
+   "widthDeg": 12.180534907775879,
+   "heightDeg": 5.86470199263283,
+   "raDeg": 82.60826541666667,
+   "decDeg": 31.320587166666666,
+   "C": [
+    -0.997493336821633,
+    0.06575800676733563,
+    -0.02613288239806845
+   ],
+   "top": [
+    -0.028936888504739168,
+    -0.042056407731394935,
+    0.9986961074583173
+   ],
+   "right": [
+    0.06457321023542598,
+    0.9969489170036336,
+    0.04385381859284042
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.141,
+    0.102,
+    0.122
+   ]
+  },
+  "110": {
+   "file": "photos/img_110.jpg",
+   "credit": "장형동",
+   "widthDeg": 0.4514502885740354,
+   "heightDeg": 0.44624625066540097,
+   "raDeg": 337.42521708333334,
+   "decDeg": -20.823538916666667,
+   "C": [
+    0.4380386515697967,
+    0.32051328723382727,
+    -0.8398769983976704
+   ],
+   "top": [
+    -0.33209328179240605,
+    0.925886744107516,
+    0.18013269907024862
+   ],
+   "right": [
+    0.8353659030145197,
+    0.200012424095478,
+    0.5120144903107595
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.118,
+    0.114,
+    0.114
+   ]
+  },
+  "117": {
+   "file": "photos/img_117.jpg",
+   "credit": "별하늘지기 김승준",
+   "widthDeg": 2.529999117126357,
+   "heightDeg": 3.811396818115355,
+   "raDeg": 312.56567041666665,
+   "decDeg": 30.65501533333333,
+   "C": [
+    0.274766672196174,
+    0.950221262820081,
+    -0.14691095103786908
+   ],
+   "top": [
+    -0.9442367484008474,
+    0.2954942293824642,
+    0.1452588151234151
+   ],
+   "right": [
+    0.18143935300710004,
+    0.09880643747385356,
+    0.9784258015271727
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.29,
+    0.267,
+    0.282
+   ]
+  },
+  "116": {
+   "file": "photos/img_116.jpg",
+   "credit": "NASA, ESA, J. Hester (ASU)",
+   "widthDeg": 0.09901258922367127,
+   "heightDeg": 0.09901258922367127,
+   "raDeg": 83.63554166666667,
+   "decDeg": 22.015241666666668,
+   "C": [
+    -0.9917657646539044,
+    -0.07906475632290984,
+    -0.1007443912486199
+   ],
+   "top": [
+    -0.12088267905025657,
+    0.8377016335023345,
+    0.5325817788219506
+   ],
+   "right": [
+    0.04228529255058777,
+    0.5403746270275089,
+    -0.8403613606650366
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "96": {
+   "file": "photos/img_096.jpg",
+   "credit": "Mount Lemmon SkyCenter",
+   "widthDeg": 0.3675814434938516,
+   "heightDeg": 0.25329505958750365,
+   "raDeg": 250.42180166666668,
+   "decDeg": 36.45384052777778,
+   "C": [
+    0.3892273926425322,
+    0.6477687895566342,
+    0.6549027653728675
+   ],
+   "top": [
+    -0.8186853212816568,
+    0.569141000214987,
+    -0.07637320598373712
+   ],
+   "right": [
+    -0.4222041941225196,
+    -0.5064327370447307,
+    0.7518440671540454
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.063,
+    0.059,
+    0.012
+   ]
+  },
+  "103": {
+   "file": "photos/img_103.jpg",
+   "credit": "손형래",
+   "widthDeg": 15.48284139449713,
+   "heightDeg": 10.28157436353325,
+   "raDeg": 80.45384999999999,
+   "decDeg": -69.03202,
+   "C": [
+    0.14031115307012262,
+    -0.8251704160373947,
+    -0.5471805596152021
+   ],
+   "top": [
+    0.40146799992820886,
+    0.5525932657821667,
+    -0.7303862865948699
+   ],
+   "right": [
+    0.9050614483877746,
+    -0.11719414280958207,
+    0.40881451482714143
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.18,
+    0.176,
+    0.184
+   ]
+  },
+  "111": {
+   "file": "photos/img_111.jpg",
+   "credit": "ESO",
+   "widthDeg": 0.1141596822450607,
+   "heightDeg": 0.11407049499330675,
+   "raDeg": 84.68975291666668,
+   "decDeg": -69.09932333333333,
+   "C": [
+    0.1399264815088107,
+    -0.8395286285794091,
+    -0.5249878680199583
+   ],
+   "top": [
+    -0.9889679088836131,
+    -0.14452638880697136,
+    -0.03247457677614515
+   ],
+   "right": [
+    -0.04861126382782164,
+    0.5237402072917382,
+    -0.8504899413250394
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.118,
+    0.075,
+    0.063
+   ]
+  },
+  "106": {
+   "file": "photos/img_106.jpg",
+   "credit": "ESO/VISTA VMC",
+   "widthDeg": 5.869362829768546,
+   "heightDeg": 5.19582939028691,
+   "raDeg": 13.784085833333334,
+   "decDeg": -72.95990980555555,
+   "C": [
+    0.38599274135162653,
+    -0.6046239221337795,
+    -0.6967348967917582
+   ],
+   "top": [
+    -0.3720431343995612,
+    0.5890919890231855,
+    -0.7173245671346113
+   ],
+   "right": [
+    0.8441525393967647,
+    0.5360975109551179,
+    0.0024390526277340762
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.031,
+    0.031,
+    0.027
+   ]
+  },
+  "98": {
+   "file": "photos/img_098.jpg",
+   "credit": "한종현",
+   "widthDeg": 3.1824581366629907,
+   "heightDeg": 2.2210905745460456,
+   "raDeg": 10.724424999999998,
+   "decDeg": 41.266660944444446,
+   "C": [
+    -0.4818153613116441,
+    0.7953736467834712,
+    -0.36774273562708465
+   ],
+   "top": [
+    -0.8673184449681064,
+    -0.4927060502540328,
+    0.07070688128588598
+   ],
+   "right": [
+    -0.1249506807593928,
+    0.35301771916637925,
+    0.9272355781204321
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.067,
+    0.106,
+    0.165
+   ]
+  },
+  "104": {
+   "file": "photos/img_104.jpg",
+   "credit": "www.eso.org/public/images/eso0903a/",
+   "widthDeg": 0.3750763746859208,
+   "heightDeg": 0.3948172365114956,
+   "raDeg": 201.36489083333333,
+   "decDeg": -43.01768991666667,
+   "C": [
+    0.600097271221962,
+    -0.7275628206317937,
+    0.33246895660537035
+   ],
+   "top": [
+    -0.10342519177089857,
+    0.341565906024243,
+    0.93414986032702
+   ],
+   "right": [
+    -0.7932127676601707,
+    -0.5949664476894025,
+    0.12972444389838622
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.016,
+    0.016,
+    0.02
+   ]
+  },
+  "99": {
+   "file": "photos/img_099.jpg",
+   "credit": "",
+   "widthDeg": 5.040994380695751,
+   "heightDeg": 3.2228232303666844,
+   "raDeg": 187.54166666666669,
+   "decDeg": 12.82611111111111,
+   "C": [
+    0.05741131529289016,
+    -0.2548623814264446,
+    0.9652715200449985
+   ],
+   "top": [
+    -0.9692926779738638,
+    0.21734392037983988,
+    0.11503618865460404
+   ],
+   "right": [
+    -0.23911429338832121,
+    -0.9422349955332604,
+    -0.23455823986771487
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.094,
+    0.09,
+    0.102
+   ]
+  },
+  "109": {
+   "file": "photos/img_109.jpg",
+   "credit": "장형동",
+   "widthDeg": 0.7225434252657014,
+   "heightDeg": 0.7225434252657014,
+   "raDeg": 350.12308375,
+   "decDeg": 8.196266583333333,
+   "C": [
+    0.02580455127139187,
+    0.6638300452796412,
+    -0.7474381553799029
+   ],
+   "top": [
+    -0.48845535730907347,
+    0.6607281015622828,
+    0.569955910331639
+   ],
+   "right": [
+    0.8722072512022286,
+    0.3503827147419396,
+    0.34130113413277885
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.043,
+    0.043,
+    0.043
+   ]
+  },
+  "101": {
+   "file": "photos/img_101.jpg",
+   "credit": "",
+   "widthDeg": 0.07464679208860697,
+   "heightDeg": 0.08323117317879677,
+   "raDeg": 339.0041666666667,
+   "decDeg": 33.96194444444445,
+   "C": [
+    -0.05321744050972718,
+    0.932098395669516,
+    -0.3582743150379443
+   ],
+   "top": [
+    -0.8508920977690033,
+    -0.23010703705080449,
+    -0.47226410985164274
+   ],
+   "right": [
+    -0.5226380602097961,
+    0.2797200963284802,
+    0.8053608667734776
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.055,
+    0.055,
+    0.063
+   ]
+  },
+  "100": {
+   "file": "photos/img_100.jpg",
+   "credit": "",
+   "widthDeg": 0.37094498888301414,
+   "heightDeg": 0.29636959007632485,
+   "raDeg": 194.94166666666666,
+   "decDeg": 27.96888888888889,
+   "C": [
+    0.018812644478665208,
+    0.02998227951482746,
+    0.9993733773334239
+   ],
+   "top": [
+    -0.4197137753297269,
+    0.9074507944118465,
+    -0.019323625947951204
+   ],
+   "right": [
+    -0.907461531529677,
+    -0.41908724465963365,
+    0.029655524905311814
+   ],
+   "darkAlpha": 0,
+   "bg": [
+    0.129,
+    0.122,
+    0.122
+   ]
+  }
+ }
+}

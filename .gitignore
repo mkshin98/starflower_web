@@ -1,3 +1,9 @@
 .idea/*
 !.idea/starflower_web.iml
 z10_download/*.zip
+
+# z42_univ_tour (우주여행 웹): 파이썬 캐시, 나중에 npm/빌드를 쓰면 생기는 폴더
+__pycache__/
+*.pyc
+node_modules/
+z42_univ_tour/dist/
