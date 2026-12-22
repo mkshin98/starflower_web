@@ -1,0 +1,82 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; background: #000; color: #e8ecf4; overflow: hidden;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; }
+#app { position: fixed; inset: 0; }
+
+.view { position: absolute; overflow: hidden; background: #000; }
+.view canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.labels { position: absolute; inset: 0; pointer-events: none; }
+.label { position: absolute; transform: translate(8px, -50%); font-size: 13px; white-space: nowrap;
+  color: #ffe9a8; text-shadow: 0 0 4px #000, 0 0 2px #000; }
+.label::before { content: ""; position: absolute; left: -9px; top: 50%; width: 5px; height: 5px;
+  margin-top: -3px; border-radius: 50%; background: currentColor; }
+.label.gal { color: #9fd3ff; }
+/* 별자리 이름 (하늘 창): 별자리선과 같은 푸른색, 글자 가운데가 위치 */
+.cname { position: absolute; transform: translate(-50%, -50%); font-size: 12px; white-space: nowrap;
+  color: rgba(130, 165, 225, .85); text-shadow: 0 0 3px #000; letter-spacing: .03em; }
+.cname.minor { font-size: 10px; color: rgba(120, 150, 205, .7); }
+body.swap #skyWrap .cname { font-size: 14px; } body.swap #skyWrap .cname.minor { font-size: 11px; }
+@media (min-width: 900px) and (min-aspect-ratio: 4/3) { #skyWrap .cname { font-size: 14px; } #skyWrap .cname.minor { font-size: 11px; } }
+.label.left { transform: translate(calc(-100% - 8px), -50%); }
+.label.left::before { left: auto; right: -9px; }
+
+/* 휴대폰 세로: 3D 전체 화면, 하늘은 왼쪽 위 작은 창 */
+#mainWrap { inset: 0; }
+#skyWrap { top: calc(env(safe-area-inset-top) + 52px); left: 12px; width: min(38vw, 220px); aspect-ratio: 1;
+  border-radius: 14px; border: 1px solid rgba(255,255,255,.25); z-index: 5; cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,.6); transition: all .35s ease; }
+.skyTag { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 8px; font-size: 11px;
+  background: linear-gradient(transparent, rgba(0,0,0,.7)); color: #cfd6e4; pointer-events: none; }
+#skyWrap .label { font-size: 11px; }
+/* 사진 출처: 사진이 보일 때만 */
+.skyCredit { position: absolute; right: 8px; top: 4px; font-size: 10px; color: #aab3c5; pointer-events: none;
+  text-shadow: 0 0 3px #000; transition: opacity .6s; opacity: 0; white-space: nowrap; }
+body.swap .skyCredit { top: auto; bottom: 200px; right: 12px; font-size: 12px; }
+@media (min-width: 900px) and (min-aspect-ratio: 4/3) { .skyCredit, body.swap .skyCredit { top: auto; bottom: 10px; right: 12px; font-size: 12px; } }
+
+/* 하늘을 눌러 크게 보기: 자리를 바꾼다 */
+body.swap #skyWrap { top: 0; left: 0; width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; border: 0; z-index: 1; }
+body.swap #mainWrap { inset: auto; top: calc(env(safe-area-inset-top) + 52px); left: 12px; width: min(38vw, 220px);
+  aspect-ratio: 1; border-radius: 14px; border: 1px solid rgba(255,255,255,.25); z-index: 5; cursor: pointer; }
+body.swap #mainWrap .label { font-size: 10px; }
+body.swap .skyTag { font-size: 13px; bottom: auto; top: calc(env(safe-area-inset-top) + 52px); left: auto; right: 12px; width: auto; background: none; }
+
+#topBar { position: absolute; top: 0; left: 0; right: 0; z-index: 10; display: flex; justify-content: space-between;
+  align-items: center; padding: calc(env(safe-area-inset-top) + 10px) 16px 10px;
+  background: linear-gradient(rgba(0,0,0,.75), transparent); pointer-events: none; }
+.brand { font-weight: 700; font-size: 17px; letter-spacing: .02em; }
+#stepNo { font-size: 14px; color: #aab3c5; }
+
+/* 아래쪽 설명 시트: 접으면 제목 + 2줄, 누르면 펼침 */
+#sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 10;
+  padding: 6px 18px calc(env(safe-area-inset-bottom) + 12px);
+  background: rgba(10, 14, 24, .82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-radius: 18px 18px 0 0; border-top: 1px solid rgba(255,255,255,.12); }
+.grip { width: 40px; height: 4px; border-radius: 2px; background: rgba(255,255,255,.3); margin: 2px auto 8px; }
+#stepTitle { margin: 0 0 4px; font-size: 19px; }
+#stepText { margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: #c9d1e0; cursor: pointer;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#sheet.open #stepText { -webkit-line-clamp: unset; }
+#nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#nav button { width: 56px; height: 44px; border-radius: 12px; border: 0; font-size: 18px; color: #fff;
+  background: rgba(255,255,255,.12); }
+#nav button:active { background: rgba(255,255,255,.25); }
+#nav button:disabled { opacity: .3; }
+#dots { display: flex; gap: 8px; }
+#dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.25); }
+#dots i.on { background: #9fd3ff; }
+
+#hint { position: absolute; left: 50%; transform: translateX(-50%); z-index: 9; bottom: 190px;
+  font-size: 12px; color: #aab3c5; background: rgba(0,0,0,.5); padding: 4px 10px; border-radius: 10px;
+  white-space: nowrap; transition: opacity 1s; pointer-events: none; }
+#hint.hide { opacity: 0; }
+
+/* 넓은 가로 화면(태블릿, PC): PC판처럼 왼쪽 하늘, 오른쪽 3D */
+@media (min-width: 900px) and (min-aspect-ratio: 4/3) {
+  #skyWrap, body.swap #skyWrap { top: 0; left: 0; width: 38%; height: 100%; aspect-ratio: auto;
+    border-radius: 0; border: 0; border-right: 1px solid rgba(255,255,255,.15); z-index: 1; }
+  #mainWrap, body.swap #mainWrap { inset: 0 0 0 38%; width: auto; height: auto; aspect-ratio: auto; border-radius: 0; border: 0; z-index: 1; }
+  .skyTag, body.swap .skyTag { top: 56px; bottom: auto; left: 12px; right: auto; width: auto; font-size: 13px; background: none; }
+  #sheet { left: auto; right: 20px; bottom: 20px; width: 440px; border-radius: 18px; border: 1px solid rgba(255,255,255,.12); }
+  #hint { left: 69%; bottom: auto; top: 60px; }
+}

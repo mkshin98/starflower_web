@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>은하단 여행 - 시제품</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <div id="mainWrap" class="view">
+    <canvas id="mainCanvas"></canvas>
+    <div id="mainLabels" class="labels"></div>
+  </div>
+  <div id="skyWrap" class="view" title="눌러서 크게/작게">
+    <canvas id="skyCanvas"></canvas>
+    <div id="skyLabels" class="labels"></div>
+    <div class="skyTag">지구에서 본 하늘</div>
+    <div class="skyCredit"></div>
+  </div>
+
+  <header id="topBar">
+    <span class="brand">은하단 여행</span>
+    <span id="stepNo">1 / 2</span>
+  </header>
+
+  <section id="sheet">
+    <div class="grip"></div>
+    <h2 id="stepTitle"></h2>
+    <p id="stepText"></p>
+    <div id="nav">
+      <button id="btnPrev" aria-label="이전 단계">◀</button>
+      <div id="dots"></div>
+      <button id="btnNext" aria-label="다음 단계">▶</button>
+    </div>
+  </section>
+  <div id="hint">한 손가락: 돌리기 · 두 손가락: 확대/이동 · 두 번 누르기: 처음 시점</div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

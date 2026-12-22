@@ -61,6 +61,42 @@
 		</tr>
 	</table>
 
+	<h3>이동 경로</h3>
+	<p>
+		<!-- 경로 URL을 data-route에 넣으면 버튼 활성화, 비워 두면 비활성화 -->
+		<button type="button" id="routeButton"
+				data-route="https://www.google.com/maps/dir/?api=1&amp;origin=Cairo%20International%20Airport&amp;destination=Aliyah%20Eco-Lodge%2C%20Bawiti%2C%20Egypt&amp;waypoints=Great%20Pyramid%20of%20Giza%7CAmarante%20Pyramids%20Hotel%2C%20Giza%7CBawiti%2C%20Egypt%7CBlack%20Desert%2C%20Egypt%7CCrystal%20Mountain%2C%20Farafra%2C%20Egypt%7C27.3528126%2C28.1707532&amp;travelmode=driving">
+			구글맵 경로 보기</button>
+	</p>
+	<script>
+		(function () {
+			const btn = document.getElementById('routeButton');
+			const url = (btn.dataset.route || '').trim();
+			if (url) {
+				btn.addEventListener('click', () => window.open(url, '_blank'));
+			} else {
+				btn.disabled = true;
+				btn.title = '경로 준비 중';
+			}
+		})();
+	</script>
+	<ul style="line-height: 1.7em;">
+		<li>경로: 카이로 국제공항 → 기자 대피라미드 → Amarante Pyramids Hotel(기자) → 바위티 → 흑사막 → 크리스탈 마운틴(파라프라) → 27.3528, 28.1708 → Aliyah Eco-Lodge(바위티)</li>
+		<li>카이로 국제공항 → 가장 먼 지점(27.3528, 28.1708): 약 564 km, 차량 약 6시간 28분 (구글맵 기준, 2026-12-14 조회, 유료 도로 포함)</li>
+	</ul>
+	<table class="noborder">
+		<tr>
+			<td class="noborder">
+				<img src="./../z90_images/i40_obsrv/2027-08_EGY/trv202708_EZY_path01.png"
+					 class="width100"
+					 onclick="simpleLightbox('../z90_images/i40_obsrv/2027-08_EGY/trv202708_EZY_path01.png');"	>
+			</td>
+		</tr>
+		<tr>
+			<td class="noborder" align="center">2027 이집트 개기 일식 여행 경로 및 일정 (6박 7일)</td>
+		</tr>
+	</table>
+
 	<h3>이집트 밤하늘: 2025년 7월 25일 칼바리 기준</h3>
 	<ul style="line-height: 1.7em;">
 		<li>일몰/출: 17:50 ~ 07:07</li>
